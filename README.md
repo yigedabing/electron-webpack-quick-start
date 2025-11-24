@@ -10,6 +10,12 @@ Thanks to the power of `electron-webpack` this template comes packed with...
 
 Make sure to check out [`electron-webpack`'s documentation](https://webpack.electron.build/) for more details.
 
+## 📚 Documentation
+
+Comprehensive API documentation is available:
+- **[API Documentation](./API_DOCUMENTATION.md)** - Complete API reference with examples and usage instructions for all public functions, components, and build scripts
+- **Source Code** - All source files include JSDoc comments for inline documentation
+
 ## Getting Started
 Simply clone down this repository, install dependencies, and get started on your application.
 
@@ -44,3 +50,5 @@ yarn dist
 # `yarn compile` & create unpacked build with electron-builder
 yarn dist:dir
 ```
+
+For detailed information about each script and advanced usage, see the [Build Scripts section](./API_DOCUMENTATION.md#build-scripts) in the API documentation.
