@@ -10,6 +10,10 @@ Thanks to the power of `electron-webpack` this template comes packed with...
 
 Make sure to check out [`electron-webpack`'s documentation](https://webpack.electron.build/) for more details.
 
+## Project Documentation
+
+- [Public API & Component Reference](docs/public-api.md) – explains every function and component provided by this starter along with usage examples.
+
 ## Getting Started
 Simply clone down this repository, install dependencies, and get started on your application.
 
